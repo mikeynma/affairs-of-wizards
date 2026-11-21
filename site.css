@@ -117,7 +117,20 @@ main > section { padding: 72px 0 0; }
 .lb-next { right: 12px; top: 50%; translate: 0 -50%; }
 .lb-close { right: 12px; top: 12px; }
 
+/* How to play: the inlay to print, and hints with their answers hidden until asked */
+.inlay { display: grid; grid-template-columns: 1fr 260px; gap: 24px; align-items: start; }
+.inlay-pic img { display: block; width: 100%; border: 1px solid var(--border); border-radius: 8px; }
+.hints-head { margin-top: 36px; }
+.hints { display: grid; gap: 10px; margin-top: 16px; }
+.hint { border: 1px solid var(--border); border-radius: 10px; background: var(--card); }
+.hint summary { cursor: pointer; padding: 12px 16px; font-weight: 600; font-size: 0.95rem; }
+.hint summary:hover { color: var(--primary); }
+.hint summary small { margin-left: 6px; font-weight: 400; color: var(--muted); }
+.hint[open] summary small { display: none; }
+.hint p { margin: 0; padding: 0 16px 14px 34px; color: var(--muted); font-size: 0.93rem; }
+
 @media (max-width: 860px) {
+  .inlay { grid-template-columns: 1fr; }
   .top nav { display: none; }
   .top .btn { margin-left: auto; }
   .hero, .two, .download { grid-template-columns: 1fr; }
