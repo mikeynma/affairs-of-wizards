@@ -142,7 +142,7 @@
       <p>Print it at 100% (actual size, not &ldquo;fit to page&rdquo;), cut on the corner marks, and fold on the dashed ones.</p>
       <div class="actions"><a class="btn" href="affairs-of-wizards-inlay.pdf" download>Download the inlay (PDF)</a></div>
     </div>
-    <a class="inlay-pic" href="affairs-of-wizards-inlay.png"><img src="affairs-of-wizards-inlay.png" width="530" height="840" loading="lazy" alt="The cassette inlay: a black cover with ZX SPECTRUM NEXT and rainbow stripes over the title screen and an arena of creatures, the line Summon. Bluff. Be the last wizard standing., the spine and flap with the title; below it the white two-panel leaflet in Spectrum lettering"></a>
+    <a class="inlay-pic" data-caption="The inlay: the card (back flap, spine, front) above the leaflet. Zoom in to read it." href="affairs-of-wizards-inlay.png"><img src="affairs-of-wizards-inlay.png" width="530" height="840" loading="lazy" alt="The cassette inlay: a black cover with ZX SPECTRUM NEXT and rainbow stripes over the title screen and an arena of creatures, the line Summon. Bluff. Be the last wizard standing., the spine and flap with the title; below it the white two-panel leaflet in Spectrum lettering"></a>
   </article>
 </section>
 
@@ -344,7 +344,12 @@
 </footer>
 
 <dialog class="lightbox" aria-label="Screenshot">
-  <figure><img alt=""><figcaption></figcaption></figure>
+  <figure><div class="lb-view"><img alt=""></div><figcaption></figcaption></figure>
+  <div class="lb-zoom" role="group" aria-label="Zoom">
+    <button type="button" class="lb-out" aria-label="Zoom out">&minus;</button>
+    <button type="button" class="lb-fit" aria-label="Fit it to the screen">Fit</button>
+    <button type="button" class="lb-in" aria-label="Zoom in">+</button>
+  </div>
   <button class="lb-btn lb-prev" type="button" aria-label="Previous picture">&lsaquo;</button>
   <button class="lb-btn lb-next" type="button" aria-label="Next picture">&rsaquo;</button>
   <button class="lb-btn lb-close" type="button" autofocus aria-label="Close">&times;</button>
